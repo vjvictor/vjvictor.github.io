@@ -1,897 +1,1357 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vijay Victor | Economist | IIT Goa</title>
+<meta name="description" content="Vijay Victor is an economist and Assistant Professor at IIT Goa. Research in behavioural economics, health economics, applied econometrics, and public policy.">
+<meta name="author" content="Vijay Victor">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1d3461">
+<link rel="canonical" href="https://vjvictor.github.io/">
+<meta property="og:title" content="Vijay Victor | Economist">
+<meta property="og:description" content="Research, publications, teaching, and academic profile of Vijay Victor, IIT Goa.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vjvictor.github.io/">
+<meta property="og:image" content="https://vjvictor.github.io/vijay.png">
+<meta property="og:image:alt" content="Vijay Victor">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vijay Victor | Economist">
+<meta name="twitter:description" content="Research, publications, teaching, and academic profile of Vijay Victor, IIT Goa.">
+<meta name="twitter:image" content="https://vjvictor.github.io/vijay.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Source+Sans+3:wght@400;500;600&amp;display=swap" rel="stylesheet">
 
-  <title>Vijay Victor</title>
+<script>
+  (() => {
+    const preferred = matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
 
-  <meta name="description" content="Vijay Victor is an economist and Assistant Professor of Economics. His research covers behavioural economics, health economics, applied econometrics, causal inference, and public policy." />
-  <meta name="keywords" content="Vijay Victor, Dr Vijay Victor, Vijay Victor economist, Economics, Behavioural Economics, Health Economics, Applied Econometrics, Causal Inference, Public Policy, IIT Roorkee, IIT Goa, Health Economics India, Discrete Choice Experiments, Difference-in-Differences" />
-  <meta name="author" content="Vijay Victor" />
-  <meta name="robots" content="index, follow" />
+    let theme = preferred;
 
-  <link rel="canonical" href="https://vjvictor.github.io/" />
-  <link rel="me" href="https://scholar.google.com/citations?hl=en&user=eRmy9ssAAAAJ" />
-  <link rel="me" href="https://orcid.org/0000-0002-0885-5578" />
-  <link rel="me" href="https://in.linkedin.com/in/vijay-victor-95059a52" />
+    try {
+      const saved = localStorage.getItem("vv-theme");
+      if (saved === "light" || saved === "dark") theme = saved;
+    } catch (_) {}
 
-  <meta property="og:title" content="Vijay Victor" />
-  <meta property="og:description" content="Vijay Victor is an economist and Assistant Professor of Economics. His research covers behavioural economics, health economics, applied econometrics, causal inference, and public policy." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://vjvictor.github.io/" />
-  <meta property="og:site_name" content="Vijay Victor" />
-  <meta property="og:image" content="https://vjvictor.github.io/vijay.png" />
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]').content =
+      theme === "dark" ? "#10100e" : "#1d3461";
+  })();
+</script>
 
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Vijay Victor" />
-  <meta name="twitter:description" content="Vijay Victor is an economist and Assistant Professor of Economics. His research covers behavioural economics, health economics, applied econometrics, causal inference, and public policy." />
-  <meta name="twitter:image" content="https://vjvictor.github.io/vijay.png" />
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f9f8f4;
+    --paper: #fff;
+    --ink: #1a1a17;
+    --muted: #5a5a54;
+    --rule: #dedbd2;
+    --accent: #1d3461;
+    --hover: #8b2e16;
+    --soft: #eef2f9;
+    --header-offset: 5rem;
+    --serif: "EB Garamond", Georgia, serif;
+    --sans: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  }
 
-  <meta name="theme-color" content="#1d3461" />
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #10100e;
+    --paper: #181815;
+    --ink: #ede9df;
+    --muted: #b8b2a8;
+    --rule: #393930;
+    --accent: #8cb9e3;
+    --hover: #efaa94;
+    --soft: #192330;
+  }
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 
-  <style>
-    /* ── Design tokens ── */
-    :root {
-      --bg:          #f9f8f4;
-      --paper:       #ffffff;
-      --ink:         #1a1a17;
-      --muted:       #5a5a54;
-      --faint:       #66645c;
-      --rule:        #e0ddd4;
-      --accent:      #1d3461;
-      --accent-warm: #8b2e16;
-      --accent-bg:   #eef2f9;
-      --max:         1100px;
-      --sidebar-w:   280px;
-      --serif:       "EB Garamond", Georgia, serif;
-      --sans:        "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif;
-      --shadow:      0 2px 24px rgba(26,26,23,.07);
-    }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--header-offset);
+  }
 
-    [data-theme="dark"] {
-      --bg:        #10100e;
-      --paper:     #181815;
-      --ink:       #ede9df;
-      --muted:     #a8a49a;
-      --faint:     #b8b2a8;
-      --rule:      #2e2e28;
-      --accent:    #7aaddd;
-      --accent-warm:#e4907a;
-      --accent-bg: #151c26;
-      --shadow:    0 2px 24px rgba(0,0,0,.28);
-    }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1.125rem/1.65 var(--serif);
+  }
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+  p {
+    margin: 0 0 1rem;
+  }
 
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--serif);
-      font-size: 17px;
-      line-height: 1.68;
-    }
+  a {
+    color: var(--accent);
+    text-underline-offset: .2em;
+    text-decoration-thickness: 1px;
+  }
 
-    a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-    a:hover { color: var(--accent-warm); }
-    a:focus-visible,
-    button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  a:hover {
+    color: var(--hover);
+  }
 
-    /* ── Skip link ── */
-    .skip { position: absolute; left: -9999px; top: 1rem; background: var(--accent); color: #fff; padding: .6rem 1rem; z-index: 999; font-family: var(--sans); }
-    .skip:focus { left: 1rem; }
+  a,
+  button,
+  summary {
+    touch-action: manipulation;
+  }
 
-    /* ── Topbar ── */
-    .topbar {
-      position: sticky; top: 0; z-index: 50;
-      background: color-mix(in srgb, var(--paper) 92%, transparent);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--rule);
-    }
-    .topbar-inner {
-      max-width: var(--max); margin: 0 auto;
-      padding: .7rem 1.5rem;
-      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-    }
-    .site-name {
-      font-family: var(--sans); font-weight: 600; font-size: .95rem;
-      letter-spacing: .04em; text-transform: uppercase;
-      color: var(--ink); text-decoration: none;
-    }
-    .topnav {
-      display: flex; align-items: center; gap: 1.4rem;
-      font-family: var(--sans); font-size: .88rem;
-    }
-    .topnav a { color: var(--muted); text-decoration: none; }
-    .topnav a:hover { color: var(--accent); }
-    .nav-toggle {
-      display: none;
-      background: none; border: 1px solid var(--rule);
-      color: var(--ink); padding: .3rem .65rem;
-      border-radius: 4px; cursor: pointer;
-      font-family: var(--sans); font-size: .85rem;
-    }
-    .theme-btn {
-      background: none; border: 1px solid var(--rule);
-      color: var(--faint); padding: .28rem .55rem;
-      border-radius: 4px; cursor: pointer;
-      font-family: var(--sans); font-size: .8rem;
-    }
-    .theme-btn:hover { color: var(--accent); border-color: var(--accent); }
+  button {
+    font: inherit;
+  }
 
-    /* ── Page layout ── */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .skip {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    transform: translateY(-200%);
+    z-index: 100;
+    background: var(--ink);
+    color: var(--bg);
+    padding: .65rem 1rem;
+    font: 1rem var(--sans);
+  }
+
+  .skip:focus {
+    transform: none;
+    color: var(--bg);
+  }
+
+  /* Navigation */
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .topbar-inner {
+    max-width: 1120px;
+    margin: auto;
+    padding: .55rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+  }
+
+  .site-name {
+    margin-right: auto;
+    font: 600 1rem var(--sans);
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .topnav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font: .9375rem var(--sans);
+  }
+
+  .topnav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: none;
+    color: var(--muted);
+  }
+
+  .topnav a:hover {
+    color: var(--accent);
+  }
+
+  .header-actions {
+    display: flex;
+    gap: .5rem;
+  }
+
+  .theme-btn,
+  .nav-toggle {
+    min-height: 44px;
+    padding: .45rem .7rem;
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    cursor: pointer;
+    font: .875rem var(--sans);
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  /* Layout and profile */
+
+  .page {
+    max-width: 1120px;
+    margin: auto;
+    padding: 2.75rem 1.5rem 3rem;
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .sidebar {
+    align-self: start;
+  }
+
+  .profile-photo {
+    display: block;
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--rule);
+    margin-bottom: 1.2rem;
+  }
+
+  .profile-name {
+    margin: 0 0 .6rem;
+    font: 500 2rem/1.1 var(--serif);
+    letter-spacing: -.02em;
+  }
+
+  .profile-title {
+    margin: 0;
+    font: .9375rem/1.55 var(--sans);
+    color: var(--muted);
+  }
+
+  .sidebar-block {
+    margin-top: 1.3rem;
+  }
+
+  .sidebar-label {
+    margin: 0 0 .55rem;
+    font: 600 .875rem var(--sans);
+    color: var(--muted);
+  }
+
+  .fields {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font: .9375rem/1.55 var(--sans);
+    color: var(--muted);
+  }
+
+  .fields li {
+    margin: .2rem 0;
+  }
+
+  .profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    margin-top: 1rem;
+    font: .9375rem var(--sans);
+  }
+
+  .profile-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .main {
+    min-width: 0;
+  }
+
+  /* Introduction and sections */
+
+  .bio {
+    margin-bottom: 2.25rem;
+  }
+
+  .bio p {
+    font-size: 1.1875rem;
+    line-height: 1.65;
+  }
+
+  .bio p:last-child {
+    margin-bottom: 0;
+  }
+
+  .content-section {
+    margin-bottom: 2.75rem;
+  }
+
+  .content-section h2 {
+    margin: 0 0 1.25rem;
+    padding-bottom: .65rem;
+    border-bottom: 1px solid var(--rule);
+    font: 600 1rem/1.4 var(--sans);
+    letter-spacing: .045em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .section-note {
+    font: .9375rem/1.6 var(--sans);
+    color: var(--muted);
+  }
+
+  /* Publications, chapters and projects */
+
+  .pub,
+  .book,
+  .wp {
+    padding: 1.15rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .pub:first-child,
+  .book:first-child,
+  .wp:first-child {
+    padding-top: 0;
+  }
+
+  .pub:last-child,
+  .book:last-child,
+  .wp:last-child {
+    border-bottom: 0;
+  }
+
+  .pub-title,
+  .book-title,
+  .wp-title {
+    margin: 0 0 .4rem;
+    font: 500 1.25rem/1.35 var(--serif);
+  }
+
+  .pub-authors,
+  .pub-journal,
+  .book-authors,
+  .book-meta,
+  .wp-desc {
+    margin: 0 0 .2rem;
+    font: .9375rem/1.55 var(--sans);
+    color: var(--muted);
+  }
+
+  .pub-authors strong,
+  .pub-journal em,
+  .book-meta em {
+    color: var(--ink);
+  }
+
+  .paper-actions {
+    position: relative;
+    margin-top: .35rem;
+    font: .9375rem/1.6 var(--sans);
+  }
+
+  .article-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding-right: .5rem;
+  }
+
+  .paper-summary summary {
+    margin-left: 5rem;
+    width: fit-content;
+    min-height: 44px;
+    padding: .6rem .3rem .6rem 0;
+    cursor: pointer;
+    color: var(--accent);
+  }
+
+  .summary-body {
+    margin: .25rem 0 0;
+    padding: .8rem 1rem;
+    background: var(--soft);
+    border-left: 2px solid var(--accent);
+  }
+
+  .summary-body p {
+    margin: 0;
+  }
+
+  .book-links {
+    font: .9375rem var(--sans);
+  }
+
+  .book-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .wp-status {
+    display: block;
+    margin-bottom: .4rem;
+    font: 600 .875rem/1.5 var(--sans);
+    color: var(--muted);
+  }
+
+  .wp-grant {
+    margin: .6rem 0 0;
+    font: .875rem/1.5 var(--sans);
+    color: var(--muted);
+  }
+
+  /* Teaching */
+
+  .course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem;
+  }
+
+  .course-item {
+    padding: .9rem 1rem;
+    border: 1px solid var(--rule);
+    font: 1rem/1.5 var(--sans);
+  }
+
+  .course-code {
+    display: block;
+    margin-bottom: .2rem;
+    font-size: .875rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .course-institution {
+    display: block;
+    margin-top: .25rem;
+    font-size: .875rem;
+    color: var(--muted);
+  }
+
+  /* CV */
+
+  .cv-row {
+    display: grid;
+    grid-template-columns: 145px minmax(0, 1fr);
+    gap: .5rem 1rem;
+    padding: .9rem 0;
+  }
+
+  .cv-date {
+    padding-top: .15rem;
+    font: .875rem/1.6 var(--sans);
+    color: var(--muted);
+  }
+
+  .cv-row h3 {
+    margin: 0 0 .25rem;
+    font: 600 1.125rem/1.4 var(--serif);
+  }
+
+  .cv-row p {
+    margin: 0;
+    font: .9375rem/1.55 var(--sans);
+    color: var(--muted);
+  }
+
+  .subheading {
+    margin: 1.5rem 0 .65rem;
+    font: 600 .9375rem/1.5 var(--sans);
+    color: var(--muted);
+  }
+
+  /* Service, writing and contact */
+
+  .two-col {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .two-col h3 {
+    margin: 0 0 .65rem;
+    font: 600 .9375rem/1.4 var(--sans);
+  }
+
+  .plain-list {
+    padding-left: 1.2rem;
+    margin: 0;
+    font: .9375rem/1.65 var(--sans);
+  }
+
+  .plain-list li {
+    margin-bottom: .4rem;
+  }
+
+  .contact-grid {
+    display: grid;
+    gap: .7rem;
+    font: 1rem/1.6 var(--sans);
+  }
+
+  .contact-row {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: .75rem;
+  }
+
+  .contact-label {
+    color: var(--muted);
+    font-size: .875rem;
+  }
+
+  .contact-grid a {
+    overflow-wrap: anywhere;
+  }
+
+  .contact-note {
+    margin: 1rem 0 0;
+    font: .9375rem/1.6 var(--sans);
+    color: var(--muted);
+  }
+
+  .footer {
+    max-width: 1120px;
+    margin: auto;
+    padding: 1.25rem 1.5rem 2rem;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .5rem;
+    font: .875rem/1.5 var(--sans);
+    color: var(--muted);
+  }
+
+  /* Responsive layout */
+
+  @media (max-width: 1000px) {
     .page {
-      max-width: var(--max); margin: 0 auto;
-      padding: 3rem 1.5rem 5rem;
-      display: grid;
-      grid-template-columns: var(--sidebar-w) 1fr;
-      gap: 3.5rem;
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: 2rem;
     }
 
-    /* ── Sidebar ── */
-    .sidebar { align-self: start; position: sticky; top: 4.5rem; }
+    .topnav {
+      gap: .75rem;
+    }
+
+    .cv-row {
+      grid-template-columns: 1fr;
+      gap: .25rem;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .topbar-inner {
+      gap: .5rem;
+    }
+
+    .topnav {
+      order: 3;
+      width: 100%;
+      flex-wrap: wrap;
+      gap: 0 1.1rem;
+      border-top: 1px solid var(--rule);
+      padding: .35rem 0;
+    }
+
+    .nav-ready .nav-toggle {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .nav-ready .topnav {
+      display: none;
+      max-height: 55dvh;
+      overflow-y: auto;
+    }
+
+    .nav-ready .topnav.open {
+      display: flex;
+    }
+
+    .page {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      padding-top: 1.75rem;
+    }
+
+    .sidebar {
+      display: grid;
+      grid-template-columns: 110px minmax(0, 1fr);
+      gap: 0 1.25rem;
+    }
 
     .profile-photo {
-      width: 90%;
-      max-width: 240px;
-      margin: 0 0 1.25rem 0;
-      aspect-ratio: 4/5;
-      display: block;
-      border: 1px solid var(--rule);
-      border-radius: 6px;
-      overflow: hidden;
-      background: var(--paper);
-    }
-
-    .profile-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+      width: 110px;
+      grid-row: 1 / 3;
+      margin: 0;
     }
 
     .profile-name {
-      margin: 0; font-family: var(--serif);
-      font-size: 1.6rem; font-weight: 500; line-height: 1.1;
-      letter-spacing: -.02em;
+      font-size: 1.8rem;
     }
+
     .profile-title {
-      margin: .55rem 0 0;
-      font-family: var(--sans); font-size: .9rem;
-      color: var(--muted); line-height: 1.5;
+      font-size: .875rem;
     }
 
     .sidebar-block {
-      margin-top: 1.2rem; padding-top: 1rem;
-      border-top: 1px solid var(--rule);
-    }
-    .sidebar-label {
-      margin: 0 0 .45rem;
-      font-family: var(--sans); font-size: .73rem;
-      text-transform: uppercase; letter-spacing: .13em;
-      color: var(--faint);
-    }
-    .sidebar-block p,
-    .sidebar-block li {
-      margin: 0; font-family: var(--sans); font-size: .88rem; color: var(--muted); line-height: 1.4;
-    }
-    .sidebar-block ul { list-style: none; padding: 0; margin: 0; }
-    .sidebar-block ul li { padding: .25rem 0; }
-    .sidebar-block ul li::before { content: "—"; margin-right: .45rem; color: var(--faint); }
-
-    .ext-links { display: grid; gap: .3rem; }
-    .ext-link {
-      display: flex; align-items: center; justify-content: space-between;
-      font-family: var(--sans); font-size: .87rem;
-      padding: .32rem 0;
-      border-bottom: 1px solid var(--rule);
-      text-decoration: none;
-      color: var(--accent);
-    }
-    .ext-link:last-child { border-bottom: 0; }
-    .ext-link .arrow { color: var(--faint); font-size: .8rem; }
-
-    /* ── Main content ── */
-    .main { min-width: 0; }
-
-    /* ── Bio section ── */
-    .bio {
-      border-bottom: 2px solid var(--rule);
-      padding-bottom: 2.25rem;
-      margin-bottom: 2.25rem;
-    }
-    .bio p {
-      margin: 0 0 1rem; font-size: 1.08rem; max-width: 720px;
-      color: var(--ink);
-    }
-    .bio p:last-of-type { margin-bottom: 0; }
-
-    .text-links {
-      margin-top: 1.1rem;
-      display: flex; flex-wrap: wrap; gap: .6rem 1.4rem;
-      font-family: var(--sans); font-size: .9rem;
-    }
-    .text-links a { font-weight: 500; }
-
-    /* ── News strip ── */
-    .news-strip {
-      border-left: 3px solid var(--accent);
-      padding: .7rem 1rem;
-      background: var(--accent-bg);
-      margin-bottom: 2.25rem;
-    }
-    .news-strip h2 {
-      margin: 0 0 .5rem;
-      font-family: var(--sans); font-size: .75rem;
-      text-transform: uppercase; letter-spacing: .13em; color: var(--faint);
-    }
-    .news-items { display: grid; gap: .4rem; }
-    .news-item {
-      display: grid; grid-template-columns: 90px 1fr; gap: .5rem;
-      font-family: var(--sans); font-size: .87rem;
-    }
-    .news-date { color: var(--faint); }
-    .news-body { color: var(--ink); }
-
-    /* ── Section headings ── */
-    .content-section { margin-bottom: 2.75rem; }
-    .content-section h2 {
-      margin: 0 0 1.1rem;
-      padding-bottom: .45rem;
-      border-bottom: 1px solid var(--rule);
-      font-family: var(--sans); font-size: 1rem;
-      font-weight: 600; letter-spacing: .03em;
-      text-transform: uppercase; color: var(--muted);
-    }
-    .content-section > p {
-      margin: 0 0 .9rem; max-width: 720px;
-    }
-
-    /* ── Publications ── */
-    .pub-list { display: grid; gap: 0; }
-    .pub {
-      padding: 1.1rem 0;
-      border-bottom: 1px solid var(--rule);
-    }
-    .pub:first-child { padding-top: 0; }
-    .pub:last-child { border-bottom: 0; }
-
-    .pub-title {
-      margin: 0 0 .3rem;
-      font-family: var(--serif); font-size: 1.05rem;
-      font-weight: 500; line-height: 1.38;
-    }
-    .pub-authors {
-      margin: 0 0 .15rem;
-      font-family: var(--sans); font-size: .88rem; color: var(--muted);
-    }
-    .pub-journal {
-      margin: 0;
-      font-family: var(--sans); font-size: .88rem; color: var(--muted);
-    }
-    .pub-journal em { font-style: italic; color: var(--ink); }
-    .pub-links {
-      margin-top: .5rem; display: flex; flex-wrap: wrap; gap: .5rem 1.1rem;
-      font-family: var(--sans); font-size: .82rem;
-    }
-    .pub-links a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    .pub-links a:hover { text-decoration: underline; color: var(--accent-warm); }
-
-    /* abstract toggle */
-    .abstract-btn {
-      background: none; border: none; cursor: pointer;
-      font-family: var(--sans); font-size: .82rem; color: var(--faint);
-      padding: 0; font-weight: 500;
-    }
-    .abstract-btn:hover { color: var(--accent); }
-    .abstract-body {
-      margin-top: .65rem; padding: .75rem 1rem;
-      background: var(--bg); border-left: 2px solid var(--rule);
-      font-family: var(--sans); font-size: .87rem; color: var(--muted);
-      line-height: 1.62;
       display: none;
     }
-    .abstract-body.open { display: block; }
 
-    /* ── Books ── */
-    .book-list { display: grid; gap: 0; }
-    .book {
-      padding: 1.1rem 0;
-      border-bottom: 1px solid var(--rule);
-    }
-    .book:first-child { padding-top: 0; }
-    .book:last-child { border-bottom: 0; }
-    .book-title {
-      margin: 0 0 .3rem;
-      font-family: var(--serif); font-size: 1.05rem;
-      font-weight: 500; line-height: 1.38;
-    }
-    .book-authors {
-      margin: 0 0 .15rem;
-      font-family: var(--sans); font-size: .88rem; color: var(--muted);
-    }
-    .book-meta {
-      margin: 0;
-      font-family: var(--sans); font-size: .88rem; color: var(--muted);
-    }
-    .book-meta em { font-style: italic; color: var(--ink); }
-    .book-links {
-      margin-top: .5rem; display: flex; flex-wrap: wrap; gap: .5rem 1.1rem;
-      font-family: var(--sans); font-size: .82rem;
-    }
-    .book-links a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    .book-links a:hover { text-decoration: underline; color: var(--accent-warm); }
-
-    /* ── Working papers ── */
-    .wp-list { display: grid; gap: 0; }
-    .wp {
-      padding: 1.1rem 0;
-      border-bottom: 1px solid var(--rule);
-    }
-    .wp:first-child { padding-top: 0; }
-    .wp:last-child { border-bottom: 0; }
-    .wp-status {
-      display: inline-block;
-      font-family: var(--sans); font-size: .75rem;
-      text-transform: uppercase; letter-spacing: .08em;
-      color: var(--accent-warm); font-weight: 600;
-      margin-bottom: .35rem;
-    }
-    .wp-title {
-      margin: 0 0 .3rem;
-      font-family: var(--serif); font-size: 1.05rem;
-      font-weight: 500; line-height: 1.38;
-    }
-    .wp-desc {
-      margin: 0;
-      font-family: var(--sans); font-size: .88rem; color: var(--muted);
-    }
-    .wp-grant {
+    .sidebar .profile-links {
+      grid-column: 2;
       margin-top: .5rem;
-      font-family: var(--sans); font-size: .83rem; color: var(--accent);
-    }
-    .wp-grant::before { content: "Funding: "; color: var(--faint); }
-
-    /* ── CV list ── */
-    .cv-list { display: grid; gap: 0; }
-    .cv-row {
-      display: grid; grid-template-columns: 165px 1fr;
-      gap: .6rem 1.2rem;
-      padding: .95rem 0;
-      border-bottom: 1px solid var(--rule);
-    }
-    .cv-row:first-child { padding-top: 0; }
-    .cv-row:last-child { border-bottom: 0; }
-    .cv-date {
-      font-family: var(--sans); font-size: .85rem;
-      color: var(--faint); padding-top: .15rem;
-    }
-    .cv-row h3 { margin: 0 0 .2rem; font-family: var(--serif); font-size: 1rem; font-weight: 600; }
-    .cv-row p { margin: 0; font-family: var(--sans); font-size: .88rem; color: var(--muted); }
-
-    /* ── Teaching ── */
-    .course-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem;
-    }
-    .course-item {
-      padding: .75rem .9rem;
-      border: 1px solid var(--rule);
-      font-family: var(--sans); font-size: .88rem;
-    }
-    .course-code {
-      display: block; font-weight: 600; color: var(--accent);
-      font-size: .82rem; text-transform: uppercase; letter-spacing: .04em;
-      margin-bottom: .15rem;
-    }
-    .course-institution {
-      display: block; margin-top: .25rem;
-      color: var(--faint); font-size: .78rem;
-    }
-
-    /* ── Service ── */
-    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2rem; }
-    .two-col h3 { margin: 0 0 .6rem; font-family: var(--sans); font-size: .88rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
-    .plain-list { margin: 0; padding-left: 1.1rem; }
-    .plain-list li { margin-bottom: .4rem; font-family: var(--sans); font-size: .9rem; }
-
-    /* ── Contact ── */
-    .contact-grid {
-      display: grid; gap: .55rem;
-      font-family: var(--sans); font-size: .9rem;
-    }
-    .contact-grid a { color: var(--accent); }
-    .contact-row { display: flex; gap: .6rem; align-items: baseline; }
-    .contact-label { color: var(--faint); min-width: 70px; font-size: .83rem; text-transform: uppercase; letter-spacing: .07em; }
-
-    /* ── Footer ── */
-    .footer {
-      max-width: var(--max); margin: 0 auto;
-      padding: 0 1.5rem 2.5rem;
-      border-top: 1px solid var(--rule);
-      padding-top: 1.25rem;
-      font-family: var(--sans); font-size: .82rem; color: var(--faint);
-      display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem;
-    }
-
-    /* ── Utility ── */
-    .hidden { display: none !important; }
-
-    /* ── Responsive ── */
-    @media (max-width: 860px) {
-      .page { grid-template-columns: 1fr; gap: 1.5rem; }
-      .sidebar { position: static; }
-      .profile-photo { width: 180px; aspect-ratio: 4/5; }
-      .topbar-inner { flex-wrap: wrap; }
-      .nav-toggle { display: inline-block; }
-      .topnav {
-        display: none; width: 100%;
-        flex-direction: column; align-items: stretch; gap: 0;
-        padding-top: .45rem; border-top: 1px solid var(--rule);
-      }
-      .topnav.open { display: flex; }
-      .topnav a { padding: .42rem 0; }
-      .theme-btn { align-self: flex-start; margin: .35rem 0 .2rem; }
-    }
-    @media (max-width: 640px) {
-      .cv-row,
-      .two-col,
-      .course-grid { grid-template-columns: 1fr; }
-      .cv-date { padding-top: 0; }
-      .news-item { grid-template-columns: 1fr; gap: 0; }
-      .news-date { color: var(--accent); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-  </style>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "@id": "https://vjvictor.github.io/#profile-page",
-    "url": "https://vjvictor.github.io/",
-    "name": "Vijay Victor",
-    "description": "Vijay Victor is an economist working on behavioural economics, health economics, applied econometrics, causal inference, and public policy.",
-    "mainEntity": {
-      "@type": "Person",
-      "@id": "https://vjvictor.github.io/#vijay-victor",
-      "name": "Vijay Victor",
-      "givenName": "Vijay",
-      "familyName": "Victor",
-      "honorificPrefix": "Dr.",
-      "url": "https://vjvictor.github.io/",
-      "image": "https://vjvictor.github.io/vijay.png",
-      "email": "mailto:vijay@iitgoa.ac.in",
-      "jobTitle": "Assistant Professor of Economics",
-      "description": "Vijay Victor is an economist working on behavioural economics, health economics, applied econometrics, causal inference, and public policy.",
-      "worksFor": {
-        "@type": "CollegeOrUniversity",
-        "name": "Indian Institute of Technology Goa",
-        "url": "https://www.iitgoa.ac.in/"
-      },
-      "affiliation": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Indian Institute of Technology Goa"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "University of Johannesburg"
-        }
-      ],
-      "alumniOf": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Hungarian University of Agriculture and Life Sciences"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "University of Kerala"
-        }
-      ],
-      "knowsAbout": [
-        "Behavioural Economics",
-        "Health Economics",
-        "Applied Econometrics",
-        "Causal Inference",
-        "Experimental Research Designs",
-        "Public Policy",
-        "Discrete Choice Experiments",
-        "Difference-in-Differences",
-        "Digital Consumer Behaviour",
-        "Algorithmic Pricing"
-      ],
-      "sameAs": [
-        "https://scholar.google.com/citations?hl=en&user=eRmy9ssAAAAJ",
-        "https://orcid.org/0000-0002-0885-5578",
-        "https://in.linkedin.com/in/vijay-victor-95059a52",
-        "https://publons.com/researcher/1608242/vijay-victor/",
-        "https://fee.org/people/vijay-victor/",
-        "https://mises.org/profile/vijay-victor"
-      ]
     }
   }
-  </script>
+
+  @media (max-width: 560px) {
+    .page,
+    .topbar-inner,
+    .footer {
+      padding-left: 1.1rem;
+      padding-right: 1.1rem;
+    }
+
+    .sidebar {
+      grid-template-columns: 90px minmax(0, 1fr);
+      gap: 0 1rem;
+    }
+
+    .profile-photo {
+      width: 90px;
+    }
+
+    .sidebar .profile-links {
+      grid-column: 1 / -1;
+      margin-top: .7rem;
+    }
+
+    .profile-name {
+      font-size: 1.65rem;
+    }
+
+    .course-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .bio p {
+      font-size: 1.125rem;
+    }
+
+    .content-section {
+      margin-bottom: 2.25rem;
+    }
+
+    .contact-row {
+      grid-template-columns: 1fr;
+      gap: .15rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  /* Print */
+
+  @media print {
+    :root,
+    [data-theme="dark"] {
+      color-scheme: light;
+      --bg: #fff;
+      --paper: #fff;
+      --ink: #000;
+      --muted: #333;
+      --accent: #000;
+      --rule: #bbb;
+      --soft: #fff;
+    }
+
+    body {
+      font-size: 11pt;
+    }
+
+    .topbar,
+    .skip,
+    .profile-links,
+    .paper-actions,
+    .book-links,
+    .sidebar-block {
+      display: none !important;
+    }
+
+    .page {
+      display: block;
+      max-width: none;
+      padding: 0;
+    }
+
+    .sidebar {
+      display: block;
+      margin-bottom: 1.5rem;
+    }
+
+    .profile-photo {
+      width: 90px;
+      float: right;
+      margin-left: 1rem;
+    }
+
+    .bio {
+      clear: both;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .pub,
+    .book,
+    .wp,
+    .cv-row,
+    .course-item {
+      break-inside: avoid;
+    }
+
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+
+    .footer {
+      margin-top: 1rem;
+      padding: 1rem 0;
+    }
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://vjvictor.github.io/",
+  "name": "Vijay Victor",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Vijay Victor",
+    "url": "https://vjvictor.github.io/",
+    "image": "https://vjvictor.github.io/vijay.png",
+    "jobTitle": "Assistant Professor of Economics",
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "Indian Institute of Technology Goa",
+      "url": "https://www.iitgoa.ac.in/"
+    },
+    "sameAs": [
+      "https://scholar.google.com/citations?hl=en&user=eRmy9ssAAAAJ",
+      "https://orcid.org/0000-0002-0885-5578",
+      "https://linkedin.com/in/vijay-victor-95059a52"
+    ]
+  }
+}
+</script>
 </head>
 
-<body>
+<body id="top">
 
 <a class="skip" href="#content">Skip to content</a>
 
-<header class="topbar" role="banner">
+<header class="topbar">
   <div class="topbar-inner">
     <a class="site-name" href="#top">Vijay Victor</a>
-    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+
     <nav class="topnav" id="topnav" aria-label="Page sections">
-      <a href="#research">Research</a>
       <a href="#publications">Publications</a>
-      <a href="#book-chapters">Book Chapters</a>
-      <a href="#working-papers">Working Papers</a>
+      <a href="#projects">Projects</a>
       <a href="#teaching">Teaching</a>
       <a href="#cv">CV</a>
+      <a href="#service">Service</a>
       <a href="#contact">Contact</a>
-      <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">◑</button>
     </nav>
+
+    <div class="header-actions">
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="topnav">
+        Menu
+      </button>
+
+      <button
+        class="theme-btn"
+        id="themeToggle"
+        type="button"
+        hidden>
+        Dark mode
+      </button>
+    </div>
   </div>
 </header>
 
-<div class="page" id="top">
+<div class="page">
 
   <aside class="sidebar" aria-label="Profile">
+    <img
+      class="profile-photo"
+      src="vijay.png"
+      alt="Vijay Victor"
+      width="240"
+      height="300"
+      fetchpriority="high"
+      decoding="async">
 
-    <div class="profile-photo">
-      <img src="vijay.png" alt="Vijay Victor, economist and Assistant Professor of Economics" width="240" height="300" fetchpriority="high" decoding="async" />
+    <div class="profile-identity">
+      <h1 class="profile-name">Vijay Victor</h1>
+
+      <p class="profile-title">
+        Assistant Professor of Economics<br>
+        School of Humanities &amp; Social Sciences<br>
+        Indian Institute of Technology Goa
+      </p>
     </div>
 
-    <h1 class="profile-name">Vijay Victor</h1>
-    <p class="profile-title">
-      Assistant Professor of Economics<br>
-      School of Humanities &amp; Social Sciences<br>
-      Indian Institute of Technology Goa
-    </p>
-
     <div class="sidebar-block">
-      <p class="sidebar-label">Education</p>
-      <p>Ph.D., Economics<br>Szent István University (now Hungarian University of Agriculture and Life Sciences)</p>
-    </div>
+      <h2 class="sidebar-label">Research interests</h2>
 
-    <div class="sidebar-block">
-      <p class="sidebar-label">Research fields</p>
-      <ul>
-        <li>Behavioural Economics</li>
-        <li>Health Economics</li>
-        <li>Digital Consumer Behaviour</li>
-        <li>Algorithmic &amp; Personalised Pricing</li>
-        <li>Applied Econometrics &amp; Causal Inference</li>
-        <li>Experimental Research Designs</li>
-        <li>Public Policy</li>
+      <ul class="fields">
+        <li>Behavioural economics</li>
+        <li>Health economics</li>
+        <li>Digital markets</li>
+        <li>Applied econometrics</li>
       </ul>
     </div>
 
-    <div class="sidebar-block">
-      <p class="sidebar-label">Affiliations</p>
-      <p>Assistant Professor, IIT Goa</p>
-      <p style="margin-top:.3rem;">Visiting Researcher, University of Johannesburg</p>
+    <div class="profile-links" aria-label="Professional links">
+      <a href="mailto:vijay@iitgoa.ac.in">Email</a>
+      <a href="CV.pdf">CV (PDF)</a>
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=eRmy9ssAAAAJ">
+        Google Scholar
+      </a>
     </div>
-
-    <div class="sidebar-block">
-      <p class="sidebar-label">Links</p>
-      <div class="ext-links">
-        <a class="ext-link" href="mailto:vijay@iitgoa.ac.in">Email <span class="arrow">→</span></a>
-        <a class="ext-link" href="CV.pdf" target="_blank" rel="noopener">Curriculum Vitae <span class="arrow">PDF</span></a>
-        <a class="ext-link" href="https://scholar.google.com/citations?hl=en&user=eRmy9ssAAAAJ" target="_blank" rel="noopener">Google Scholar <span class="arrow">↗</span></a>
-        <a class="ext-link" href="https://orcid.org/0000-0002-0885-5578" target="_blank" rel="noopener">ORCID <span class="arrow">↗</span></a>
-        <a class="ext-link" href="https://publons.com/researcher/1608242/vijay-victor/" target="_blank" rel="noopener">Reviewer Profile <span class="arrow">↗</span></a>
-        <a class="ext-link" href="https://linkedin.com/in/vijay-victor-95059a52" target="_blank" rel="noopener">LinkedIn <span class="arrow">↗</span></a>
-      </div>
-    </div>
-
   </aside>
 
-  <main class="main" id="content">
+  <main class="main" id="content" tabindex="-1">
 
-    <!-- ── Bio ── -->
     <div class="bio" id="about">
       <p>
-        I am an economist working on behavioural economics, health economics,
-        applied econometrics, causal inference, and public policy. I am an Assistant
-        Professor of Economics in the School of Humanities and Social Sciences at the
-        Indian Institute of Technology Goa and a Visiting Researcher at the University
-        of Johannesburg.
+        I am an Assistant Professor of Economics at IIT Goa and a
+        Visiting Researcher at the University of Johannesburg.
       </p>
 
       <p>
-        My research draws on experimental and quasi-experimental techniques, as well as
-        survey-based methods, to study questions in behavioural economics, health economics,
-        and the intersection of the two.
+        My research spans behavioural and health economics, with a
+        focus on household financial protection, public-health
+        interventions, and consumer behaviour in digital markets.
+        I use experimental, quasi-experimental, and survey-based
+        methods. I have led and co-led two completed J-PAL South
+        Asia-funded projects on disease risk mapping in Kerala
+        and maternal nutrition in Karnataka.
       </p>
-
-      <p>
-        I have been Principal Investigator and Co-Principal Investigator on two completed
-        J-PAL South Asia-funded projects, on disease risk mapping in Kerala and on
-        behavioural dietary interventions for pregnant women in Karnataka.
-      </p>
-      <div class="text-links">
-        <a href="CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-        <a href="#publications">Selected Publications</a>
-        <a href="#working-papers">Working Papers &amp; Grants</a>
-        <a href="mailto:vijay@iitgoa.ac.in">vijay@iitgoa.ac.in</a>
-      </div>
     </div>
 
-    <!-- ── News ── -->
-    <div class="news-strip">
-      <h2>Recent</h2>
-      <div class="news-items">
-        <div class="news-item"><span class="news-date">Jun 2026</span><span class="news-body"><a href="https://doi.org/10.1016/j.socscimed.2026.119483" target="_blank" rel="noopener"><em>Does integrating pharmaceutical coverage into publicly financed health insurance reduce out-of-pocket spending? Difference-in-differences evidence from Kerala, India</em></a> — <span class="news-journal">Social Science &amp; Medicine</span>.</span></div>
-        <div class="news-item"><span class="news-date">May 2026</span><span class="news-body"><a href="https://doi.org/10.1016/j.ehb.2026.101585" target="_blank" rel="noopener"><em>Spousal bereavement and depression: Testing moderating effects of pre-loss circumstances and social support in India</em></a> — <span class="news-journal">Economics &amp; Human Biology</span>.</span></div>
-        <div class="news-item"><span class="news-date">Mar 2026</span><span class="news-body"><a href="https://doi.org/10.1016/j.socec.2026.102557" target="_blank" rel="noopener"><em>Behavioural nudges and maternal diet: Results from a cluster-randomised pilot trial among pregnant women in India</em></a> — <span class="news-journal">Journal of Behavioral and Experimental Economics</span>.</span></div>
-        <div class="news-item"><span class="news-date">2025</span><span class="news-body">Editorial Advisory Board Member, <em>Journal of Economic Exploitation and Inequality</em>, Emerald Publishing.</span></div>
-        <div class="news-item"><span class="news-date">2024</span><span class="news-body">J-PAL South Asia grant awarded: dengue risk and targeted health interventions in Kerala (₹16,26,785).</span></div>
-      </div>
-    </div>
-
-    <!-- ── Research ── -->
-    <section class="content-section" id="research">
-      <h2>Research</h2>
-      <p>
-        In health economics, I examine the causal effects of publicly financed insurance on
-        out-of-pocket pharmaceutical expenditure among near-poor and missing-middle households.
-        The focus is on households that typically fall outside both public targeting and private
-        insurance coverage, and whether pharmaceutical coverage expansion reduces their financial
-        exposure to health shocks.
-      </p>
-      <p>
-        A second strand covers consumer behaviour on digital platforms: how personalised and
-        algorithmic pricing strategies shape purchase decisions and fairness perceptions, and
-        how dishonesty operates in platform markets, including the moral frameworks underlying
-        incentivised fake reviews. This work spans experimental and survey-based methods across
-        India, Malaysia, and Eastern Europe.
-      </p>
-      <p>
-        On the experimental side, I use field trials and discrete choice experiments to study
-        nudges and choice architecture in maternal nutrition and public health. I have led and
-        co-led two completed J-PAL South Asia-funded projects on disease risk mapping in Kerala
-        and behavioural dietary interventions for pregnant women in Karnataka.
-      </p>
-    </section>
-
-    <!-- ── Publications ── -->
     <section class="content-section" id="publications">
       <h2>Selected Publications</h2>
 
       <div class="pub-list">
 
         <article class="pub">
-          <p class="pub-title">Does integrating pharmaceutical coverage into publicly financed health insurance reduce out-of-pocket spending? Difference-in-differences evidence from Kerala, India</p>
-          <p class="pub-authors">Menon, K. V., <strong>Victor, V.</strong>, &amp; Vaidya, O. S.</p>
-          <p class="pub-journal"><em>Social Science &amp; Medicine</em>, 404, 119483 (2026). Elsevier.</p>
-          <div class="pub-links">
-            <a href="https://www.sciencedirect.com/science/article/pii/S0277953626005599" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.1016/j.socscimed.2026.119483" target="_blank" rel="noopener">DOI</a>
-            <button class="abstract-btn" onclick="toggleAbstract(this)">▸ Abstract</button>
-          </div>
-          <div class="abstract-body">
-            Using a difference-in-differences design on household panel data from Kerala, Tamil Nadu,
-            and Karnataka (2017–2020), this paper evaluates whether Kerala's KASP reform — which
-            integrated chronic-disease medicine coverage into publicly financed insurance — reduced
-            out-of-pocket health spending. Net out-of-pocket spending fell by roughly 32%, concentrated
-            in medicine expenditure, with larger effects among poorer and chronically ill households.
+          <h3 class="pub-title">
+            Does integrating pharmaceutical coverage into publicly
+            financed health insurance reduce out-of-pocket spending?
+            Difference-in-differences evidence from Kerala, India
+          </h3>
+
+          <p class="pub-authors">
+            Menon, K. V., <strong>Victor, V.</strong>, &amp; Vaidya, O. S.
+          </p>
+
+          <p class="pub-journal">
+            <em>Social Science &amp; Medicine</em>, 404, 119483 (2026).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.1016/j.socscimed.2026.119483">
+              Article<span class="sr-only">: Pharmaceutical coverage and household spending</span>
+            </a>
+
+            <details class="paper-summary">
+              <summary>
+                Summary<span class="sr-only">: Pharmaceutical coverage and household spending</span>
+              </summary>
+
+              <div class="summary-body">
+                <p>
+                  Using a difference-in-differences design on household
+                  panel data from Kerala, Tamil Nadu, and Karnataka
+                  (2017–2020), this paper evaluates whether Kerala's
+                  KASP reform — which integrated chronic-disease medicine
+                  coverage into publicly financed insurance — reduced
+                  out-of-pocket health spending. Net out-of-pocket
+                  spending fell by roughly 32%, concentrated in medicine
+                  expenditure, with larger effects among poorer and
+                  chronically ill households.
+                </p>
+              </div>
+            </details>
           </div>
         </article>
 
         <article class="pub">
-          <p class="pub-title">Spousal bereavement and depression: Testing moderating effects of pre-loss circumstances and social support in India</p>
-          <p class="pub-authors"><strong>Victor, V.</strong></p>
-          <p class="pub-journal"><em>Economics &amp; Human Biology</em>, 61, 101585 (2026). Elsevier.</p>
-          <div class="pub-links">
-            <a href="https://www.sciencedirect.com/science/article/abs/pii/S1570677X26000158" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.1016/j.ehb.2026.101585" target="_blank" rel="noopener">DOI</a>
-            <button class="abstract-btn" onclick="toggleAbstract(this)">▸ Abstract</button>
-          </div>
-          <div class="abstract-body">
-            Using nationally representative panel data from India, this paper examines how spousal
-            bereavement affects depression, and whether social support networks and pre-loss
-            circumstances moderate this relationship.
+          <h3 class="pub-title">
+            Spousal bereavement and depression: Testing moderating
+            effects of pre-loss circumstances and social support in India
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Victor, V.</strong>
+          </p>
+
+          <p class="pub-journal">
+            <em>Economics &amp; Human Biology</em>, 61, 101585 (2026).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.1016/j.ehb.2026.101585">
+              Article<span class="sr-only">: Spousal bereavement and depression</span>
+            </a>
+
+            <details class="paper-summary">
+              <summary>
+                Summary<span class="sr-only">: Spousal bereavement and depression</span>
+              </summary>
+
+              <div class="summary-body">
+                <p>
+                  Using nationally representative panel data from India,
+                  this paper examines how spousal bereavement affects
+                  depression, and whether social support networks and
+                  pre-loss circumstances moderate this relationship.
+                </p>
+              </div>
+            </details>
           </div>
         </article>
 
         <article class="pub">
-          <p class="pub-title">Behavioural nudges and maternal diet: Results from a cluster-randomised pilot trial among pregnant women in India</p>
-          <p class="pub-authors"><strong>Victor, V.</strong>, Subramanian, S., &amp; Pradeep, D.</p>
-          <p class="pub-journal"><em>Journal of Behavioral and Experimental Economics</em>, 122, 102557 (2026). Elsevier.</p>
-          <div class="pub-links">
-            <a href="https://www.sciencedirect.com/science/article/abs/pii/S2214804326000480" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.1016/j.socec.2026.102557" target="_blank" rel="noopener">DOI</a>
-            <button class="abstract-btn" onclick="toggleAbstract(this)">▸ Abstract</button>
-          </div>
-          <div class="abstract-body">
-            Using a four-arm cluster-randomised pilot across 22 primary health centre catchments,
-            this study evaluates printed pamphlets, ASHA home visits, and research-team phone calls.
-            Over four weeks, the interventions did not improve meal frequency or dietary diversity
-            relative to routine care.
+          <h3 class="pub-title">
+            Behavioural nudges and maternal diet: Results from a
+            cluster-randomised pilot trial among pregnant women in India
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Victor, V.</strong>, Subramanian, S., &amp; Pradeep, D.
+          </p>
+
+          <p class="pub-journal">
+            <em>Journal of Behavioral and Experimental Economics</em>,
+            122, 102557 (2026).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.1016/j.socec.2026.102557">
+              Article<span class="sr-only">: Behavioural nudges and maternal diet</span>
+            </a>
+
+            <details class="paper-summary">
+              <summary>
+                Summary<span class="sr-only">: Behavioural nudges and maternal diet</span>
+              </summary>
+
+              <div class="summary-body">
+                <p>
+                  Using a four-arm cluster-randomised pilot across
+                  22 primary health centre catchments, this study
+                  evaluates printed pamphlets, ASHA home visits, and
+                  research-team phone calls. Over four weeks, the
+                  interventions did not improve meal frequency or
+                  dietary diversity relative to routine care.
+                </p>
+              </div>
+            </details>
           </div>
         </article>
 
         <article class="pub">
-          <p class="pub-title">Incentivised dishonesty: Moral frameworks underlying fake online reviews</p>
-          <p class="pub-authors"><strong>Victor, V.</strong>, James, N., &amp; Dominic, E.</p>
-          <p class="pub-journal"><em>International Journal of Consumer Studies</em>, 48(2), e13037 (2024). Wiley.</p>
-          <div class="pub-links">
-            <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/ijcs.13037" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.1111/ijcs.13037" target="_blank" rel="noopener">DOI</a>
-            <button class="abstract-btn" onclick="toggleAbstract(this)">▸ Abstract</button>
-          </div>
-          <div class="abstract-body">
-            This paper examines the moral frameworks underlying incentivised fake online reviews and
-            contributes to behavioural research on dishonesty in digital markets.
+          <h3 class="pub-title">
+            Incentivised dishonesty: Moral frameworks underlying
+            fake online reviews
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Victor, V.</strong>, James, N., &amp; Dominic, E.
+          </p>
+
+          <p class="pub-journal">
+            <em>International Journal of Consumer Studies</em>,
+            48(2), e13037 (2024).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.1111/ijcs.13037">
+              Article<span class="sr-only">: Incentivised dishonesty</span>
+            </a>
+
+            <details class="paper-summary">
+              <summary>
+                Summary<span class="sr-only">: Incentivised dishonesty</span>
+              </summary>
+
+              <div class="summary-body">
+                <p>
+                  This paper examines the moral frameworks underlying
+                  incentivised fake online reviews and contributes
+                  to behavioural research on dishonesty in digital markets.
+                </p>
+              </div>
+            </details>
           </div>
         </article>
 
         <article class="pub">
-          <p class="pub-title">Nudges and choice architecture in public policy: A bibliometric analysis</p>
-          <p class="pub-authors"><strong>Victor, V.</strong>, Nair, A. M., &amp; Meyer, D. F.</p>
-          <p class="pub-journal"><em>Journal of Behavioral and Experimental Economics</em>, 104, 102020 (2023). Elsevier.</p>
-          <div class="pub-links">
-            <a href="https://www.sciencedirect.com/science/article/abs/pii/S2214804323000460" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.1016/j.socec.2023.102020" target="_blank" rel="noopener">DOI</a>
-            <button class="abstract-btn" onclick="toggleAbstract(this)">▸ Abstract</button>
-          </div>
-          <div class="abstract-body">
-            This article provides a bibliometric analysis of research on nudges and choice architecture
-            in public policy, mapping major themes, influential contributions, and emerging directions
-            in the field.
+          <h3 class="pub-title">
+            Nudges and choice architecture in public policy:
+            A bibliometric analysis
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Victor, V.</strong>, Nair, A. M., &amp; Meyer, D. F.
+          </p>
+
+          <p class="pub-journal">
+            <em>Journal of Behavioral and Experimental Economics</em>,
+            104, 102020 (2023).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.1016/j.socec.2023.102020">
+              Article<span class="sr-only">: Nudges and choice architecture</span>
+            </a>
+
+            <details class="paper-summary">
+              <summary>
+                Summary<span class="sr-only">: Nudges and choice architecture</span>
+              </summary>
+
+              <div class="summary-body">
+                <p>
+                  This article provides a bibliometric analysis of
+                  research on nudges and choice architecture in public
+                  policy, mapping major themes, influential contributions,
+                  and emerging directions in the field.
+                </p>
+              </div>
+            </details>
           </div>
         </article>
 
         <article class="pub">
-          <p class="pub-title">Message framing and COVID-19 vaccine acceptance among millennials in South India</p>
-          <p class="pub-authors">Prakash, A., Jeyakumar Nathan, R., Kini, S., &amp; <strong>Victor, V.</strong></p>
-          <p class="pub-journal"><em>PLOS ONE</em>, 17(7), e0269487 (2022).</p>
-          <div class="pub-links">
-            <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0269487" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.1371/journal.pone.0269487" target="_blank" rel="noopener">DOI</a>
-            <button class="abstract-btn" onclick="toggleAbstract(this)">▸ Abstract</button>
-          </div>
-          <div class="abstract-body">
-            This paper studies how message framing influences COVID-19 vaccine acceptance among
-            millennials in South India.
+          <h3 class="pub-title">
+            Message framing and COVID-19 vaccine acceptance among
+            millennials in South India
+          </h3>
+
+          <p class="pub-authors">
+            Prakash, A., Jeyakumar Nathan, R., Kini, S.,
+            &amp; <strong>Victor, V.</strong>
+          </p>
+
+          <p class="pub-journal">
+            <em>PLOS ONE</em>, 17(7), e0269487 (2022).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.1371/journal.pone.0269487">
+              Article<span class="sr-only">: Message framing and vaccine acceptance</span>
+            </a>
+
+            <details class="paper-summary">
+              <summary>
+                Summary<span class="sr-only">: Message framing and vaccine acceptance</span>
+              </summary>
+
+              <div class="summary-body">
+                <p>
+                  This paper studies how message framing influences
+                  COVID-19 vaccine acceptance among millennials
+                  in South India.
+                </p>
+              </div>
+            </details>
           </div>
         </article>
 
         <article class="pub">
-          <p class="pub-title">Gym-goers' self-identification with physically attractive fitness trainers and intention to exercise</p>
-          <p class="pub-authors">Soekmawati, Nathan, R. J., <strong>Victor, V.</strong>, &amp; Pei Kian, T.</p>
-          <p class="pub-journal"><em>Behavioral Sciences</em>, 12(5), 158 (2022).</p>
-          <div class="pub-links">
-            <a href="https://www.mdpi.com/2076-328X/12/5/158" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.3390/bs12050158" target="_blank" rel="noopener">DOI</a>
-            <button class="abstract-btn" onclick="toggleAbstract(this)">▸ Abstract</button>
-          </div>
-          <div class="abstract-body">
-            This article examines gym-goers' self-identification with physically attractive fitness
-            trainers and its association with intention to exercise.
+          <h3 class="pub-title">
+            Gym-goers' self-identification with physically attractive
+            fitness trainers and intention to exercise
+          </h3>
+
+          <p class="pub-authors">
+            Soekmawati, Nathan, R. J., <strong>Victor, V.</strong>,
+            &amp; Pei Kian, T.
+          </p>
+
+          <p class="pub-journal">
+            <em>Behavioral Sciences</em>, 12(5), 158 (2022).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.3390/bs12050158">
+              Article<span class="sr-only">: Fitness trainers and intention to exercise</span>
+            </a>
+
+            <details class="paper-summary">
+              <summary>
+                Summary<span class="sr-only">: Fitness trainers and intention to exercise</span>
+              </summary>
+
+              <div class="summary-body">
+                <p>
+                  This article examines gym-goers' self-identification
+                  with physically attractive fitness trainers and its
+                  association with intention to exercise.
+                </p>
+              </div>
+            </details>
           </div>
         </article>
 
         <article class="pub">
-          <p class="pub-title">Factors influencing consumer behavior and prospective purchase decisions in a dynamic pricing environment</p>
-          <p class="pub-authors"><strong>Victor, V.</strong>, Joy Thoppan, J., Jeyakumar Nathan, R., &amp; Fekete Farkas, M.</p>
-          <p class="pub-journal"><em>Social Sciences</em>, 7(9), 153 (2018).</p>
-          <div class="pub-links">
-            <a href="https://www.mdpi.com/2076-0760/7/9/153" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.3390/socsci7090153" target="_blank" rel="noopener">DOI</a>
-            <button class="abstract-btn" onclick="toggleAbstract(this)">▸ Abstract</button>
-          </div>
-          <div class="abstract-body">
-            This paper investigates the factors that influence consumer behaviour and prospective
-            online purchase decisions when exposed to dynamic pricing, using an exploratory factor
-            analysis approach.
+          <h3 class="pub-title">
+            Factors influencing consumer behavior and prospective
+            purchase decisions in a dynamic pricing environment
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Victor, V.</strong>, Joy Thoppan, J.,
+            Jeyakumar Nathan, R., &amp; Fekete Farkas, M.
+          </p>
+
+          <p class="pub-journal">
+            <em>Social Sciences</em>, 7(9), 153 (2018).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.3390/socsci7090153">
+              Article<span class="sr-only">: Consumer behaviour and dynamic pricing</span>
+            </a>
+
+            <details class="paper-summary">
+              <summary>
+                Summary<span class="sr-only">: Consumer behaviour and dynamic pricing</span>
+              </summary>
+
+              <div class="summary-body">
+                <p>
+                  This paper investigates the factors that influence
+                  consumer behaviour and prospective online purchase
+                  decisions when exposed to dynamic pricing, using an
+                  exploratory factor analysis approach.
+                </p>
+              </div>
+            </details>
           </div>
         </article>
 
       </div>
     </section>
 
-    <!-- ── Book Chapters ── -->
+    <section class="content-section" id="projects">
+      <h2>Funded Research</h2>
+
+      <div class="wp-list">
+
+        <div class="wp">
+          <span class="wp-status">
+            Completed project — Principal Investigator
+          </span>
+
+          <h3 class="wp-title">
+            Mapping climate-induced disease risk zones for targeted
+            health interventions in Kerala
+          </h3>
+
+          <p class="wp-desc">
+            Uses satellite-derived climate data and administrative
+            dengue incidence records to identify high-risk zones and
+            inform the targeting of public-health interventions.
+          </p>
+
+          <p class="wp-grant">
+            Funding: J-PAL South Asia · ₹16,26,785
+          </p>
+        </div>
+
+        <div class="wp">
+          <span class="wp-status">
+            Completed project — Co-Principal Investigator
+          </span>
+
+          <h3 class="wp-title">
+            Effectiveness of behavioural interventions on dietary
+            intake of pregnant women in Karnataka, India
+          </h3>
+
+          <p class="wp-desc">
+            A randomised evaluation of nudge-based dietary programmes
+            administered at antenatal care clinics. Assessed impacts
+            on meal frequency and dietary diversity among pregnant women.
+          </p>
+
+          <p class="wp-grant">
+            Funding: J-PAL South Asia · ₹20,81,162
+          </p>
+        </div>
+
+        <div class="wp">
+          <span class="wp-status">
+            Funded project — Principal Investigator
+          </span>
+
+          <h3 class="wp-title">
+            Impact of traffic information on service time expectations
+            of customers in food delivery apps
+          </h3>
+
+          <p class="wp-desc">
+            Examines how real-time traffic information displayed on
+            food delivery platforms shapes consumer wait-time expectations
+            and order decisions, using a behavioural nudges and
+            consumer decision-making framework.
+          </p>
+
+          <p class="wp-grant">
+            Funding: Manipal Academy of Higher Education · ₹1,00,000
+          </p>
+        </div>
+
+      </div>
+    </section>
+
     <section class="content-section" id="book-chapters">
       <h2>Book Chapters</h2>
 
       <div class="book-list">
 
         <div class="book">
-          <p class="book-title">Nudging the Masses: The Paradox of Libertarian Paternalism in Global Populist Movements</p>
-          <p class="book-authors"><strong>Victor, V.</strong></p>
-          <p class="book-meta">In <em>Encyclopedia of New Populism and Responses in the 21st Century</em>. Springer, 2024, pp. 513–515.</p>
+          <h3 class="book-title">
+            Nudging the Masses: The Paradox of Libertarian Paternalism
+            in Global Populist Movements
+          </h3>
+
+          <p class="book-authors">
+            <strong>Victor, V.</strong>
+          </p>
+
+          <p class="book-meta">
+            In <em>Encyclopedia of New Populism and Responses in the
+            21st Century</em>. Springer, 2024, pp. 513–515.
+          </p>
+
           <div class="book-links">
-            <a href="https://link.springer.com/rwe/10.1007/978-981-99-7802-1_25" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.1007/978-981-99-7802-1_25" target="_blank" rel="noopener">DOI</a>
+            <a href="https://doi.org/10.1007/978-981-99-7802-1_25">
+              Chapter
+            </a>
           </div>
         </div>
 
         <div class="book">
-          <p class="book-title">Paying a Price to Get a Value: Choose Wisely</p>
-          <p class="book-authors"><strong>Victor, V.</strong> &amp; Dominic, E.</p>
-          <p class="book-meta">In <em>Consumer Happiness: Multiple Perspectives</em>. Springer, 2021, pp. 163–177.</p>
+          <h3 class="book-title">
+            Paying a Price to Get a Value: Choose Wisely
+          </h3>
+
+          <p class="book-authors">
+            <strong>Victor, V.</strong> &amp; Dominic, E.
+          </p>
+
+          <p class="book-meta">
+            In <em>Consumer Happiness: Multiple Perspectives</em>.
+            Springer, 2021, pp. 163–177.
+          </p>
+
           <div class="book-links">
-            <a href="https://link.springer.com/chapter/10.1007/978-981-33-6374-8_10" target="_blank" rel="noopener">View</a>
-            <a href="https://doi.org/10.1007/978-981-33-6374-8_10" target="_blank" rel="noopener">DOI</a>
+            <a href="https://doi.org/10.1007/978-981-33-6374-8_10">
+              Chapter
+            </a>
           </div>
         </div>
 
       </div>
     </section>
 
-    <!-- ── Working Papers & Projects ── -->
-    <section class="content-section" id="working-papers">
-      <h2>Working Papers &amp; Projects</h2>
-
-      <div class="wp-list">
-
-        <div class="wp">
-          <span class="wp-status">Completed project — Principal Investigator</span>
-          <p class="wp-title">Mapping climate-induced disease risk zones for targeted health interventions in Kerala</p>
-          <p class="wp-desc">
-            Uses satellite-derived climate data and administrative dengue incidence records to identify
-            high-risk zones and design scalable, evidence-based public-health interventions.
-          </p>
-          <p class="wp-grant">J-PAL South Asia · ₹16,26,785</p>
-        </div>
-
-        <div class="wp">
-          <span class="wp-status">Completed project — Co-Principal Investigator</span>
-          <p class="wp-title">Effectiveness of behavioural interventions on dietary intake of pregnant women in Karnataka, India</p>
-          <p class="wp-desc">
-            A randomised evaluation of nudge-based dietary programmes administered at antenatal
-            care clinics. Assessed impacts on dietary diversity and micronutrient intake among
-            low-income pregnant women.
-          </p>
-          <p class="wp-grant">J-PAL South Asia · ₹20,81,162</p>
-        </div>
-
-        <div class="wp">
-          <span class="wp-status">Funded project — Principal Investigator</span>
-          <p class="wp-title">Impact of traffic information on service time expectations of customers in food delivery apps</p>
-          <p class="wp-desc">
-            Examines how real-time traffic information displayed on food delivery platforms shapes
-            consumer wait-time expectations and order decisions, using a behavioural nudges
-            and consumer decision-making framework.
-          </p>
-          <p class="wp-grant">Manipal Academy of Higher Education · ₹1,00,000</p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ── Teaching ── -->
     <section class="content-section" id="teaching">
       <h2>Teaching</h2>
-      <p style="font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-bottom:1rem;">
+
+      <p class="section-note">
         Selected courses taught at IIT Goa and IIT Roorkee.
       </p>
+
       <div class="course-grid">
         <div class="course-item">
           <span class="course-code">HSC-204</span>
           Advanced Econometrics
           <span class="course-institution">IIT Goa</span>
         </div>
+
         <div class="course-item">
           <span class="course-code">HS 504</span>
           Econometrics Lab: Causal Inference
           <span class="course-institution">IIT Roorkee</span>
         </div>
+
         <div class="course-item">
           <span class="course-code">HSN 512</span>
           Behavioural Economics
           <span class="course-institution">IIT Roorkee</span>
         </div>
+
         <div class="course-item">
           <span class="course-code">HS 501</span>
           Industrial Organisation
@@ -900,53 +1360,92 @@
       </div>
     </section>
 
-    <!-- ── CV ── -->
     <section class="content-section" id="cv">
       <h2>Curriculum Vitae</h2>
+
+      <p class="section-note">
+        <a href="CV.pdf">Download full CV (PDF)</a>
+      </p>
+
+      <h3 class="subheading">Academic appointments</h3>
 
       <div class="cv-list">
         <div class="cv-row">
           <div class="cv-date">Jun 2026 – present</div>
           <div>
             <h3>Assistant Professor</h3>
-            <p>School of Humanities and Social Sciences, Indian Institute of Technology Goa, India.</p>
+            <p>
+              School of Humanities and Social Sciences,
+              Indian Institute of Technology Goa, India.
+            </p>
           </div>
         </div>
+
         <div class="cv-row">
           <div class="cv-date">Feb 2024 – Jun 2026</div>
           <div>
             <h3>Assistant Professor</h3>
-            <p>Department of Humanities and Social Sciences, Indian Institute of Technology Roorkee, India.</p>
+            <p>
+              Department of Humanities and Social Sciences,
+              Indian Institute of Technology Roorkee, India.
+            </p>
           </div>
         </div>
-        <div class="cv-row">
-          <div class="cv-date">Aug 2021 – present</div>
-          <div>
-            <h3>Visiting Researcher</h3>
-            <p>College of Business and Economics, University of Johannesburg, South Africa.</p>
-          </div>
-        </div>
+
         <div class="cv-row">
           <div class="cv-date">Jul 2022 – Jan 2024</div>
           <div>
             <h3>Assistant Professor &amp; Area Co-Chair</h3>
-            <p>Accounting, Economics and Finance Area, TA Pai Management Institute, Manipal Academy of Higher Education.</p>
+            <p>
+              Accounting, Economics and Finance Area,
+              TA Pai Management Institute,
+              Manipal Academy of Higher Education.
+            </p>
           </div>
         </div>
+
         <div class="cv-row">
           <div class="cv-date">Jul 2020 – Jun 2022</div>
           <div>
             <h3>Assistant Professor</h3>
-            <p>Department of Economics, CHRIST University, Bangalore, India.</p>
+            <p>
+              Department of Economics,
+              CHRIST University, Bangalore, India.
+            </p>
           </div>
         </div>
+      </div>
+
+      <h3 class="subheading">Research affiliation</h3>
+
+      <div class="cv-list">
+        <div class="cv-row">
+          <div class="cv-date">Aug 2021 – present</div>
+          <div>
+            <h3>Visiting Researcher</h3>
+            <p>
+              College of Business and Economics,
+              University of Johannesburg, South Africa.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subheading">Education and distinctions</h3>
+
+      <div class="cv-list">
         <div class="cv-row">
           <div class="cv-date">2017 – 2020</div>
           <div>
             <h3>PhD in Economics — <em>Summa Cum Laude</em></h3>
-            <p>Doctoral School of Economic and Regional Sciences, Szent István University (now Hungarian University of Agriculture and Life Sciences).</p>
+            <p>
+              Doctoral School of Economic and Regional Sciences,
+              Szent István University
+              (now Hungarian University of Agriculture and Life Sciences).
+            </p>
           </div>
         </div>
+
         <div class="cv-row">
           <div class="cv-date">2017</div>
           <div>
@@ -954,6 +1453,7 @@
             <p>Hungarian Government, Budapest, Hungary.</p>
           </div>
         </div>
+
         <div class="cv-row">
           <div class="cv-date">2016</div>
           <div>
@@ -961,73 +1461,105 @@
             <p>University of Kerala.</p>
           </div>
         </div>
+
         <div class="cv-row">
           <div class="cv-date">2014</div>
           <div>
             <h3>Erasmus Mundus India to Europe Fellowship</h3>
-            <p>European Commission · University of Warsaw, Warsaw, Poland.</p>
+            <p>
+              European Commission · University of Warsaw,
+              Warsaw, Poland.
+            </p>
           </div>
         </div>
       </div>
-
-      <p style="margin-top:1.25rem;font-family:var(--sans);font-size:.9rem;">
-        <a href="CV.pdf" target="_blank" rel="noopener">Download full CV (PDF) →</a>
-      </p>
     </section>
 
-    <!-- ── Service ── -->
     <section class="content-section" id="service">
       <h2>Editorial Service &amp; Reviewing</h2>
+
       <div class="two-col">
         <div>
           <h3>Editorial roles</h3>
+
           <ul class="plain-list">
-            <li>Editorial Advisory Board Member, <em>Journal of Economic Exploitation and Inequality</em>, Emerald Publishing.</li>
+            <li>
+              Editorial Advisory Board Member,
+              <em>Journal of Economic Exploitation and Inequality</em>,
+              Emerald Publishing.
+            </li>
           </ul>
         </div>
+
         <div>
           <h3>Ad hoc reviewer</h3>
+
           <ul class="plain-list">
             <li><em>Applied Economics</em></li>
             <li><em>Journal of Business Research</em></li>
             <li><em>International Journal of Emerging Markets</em></li>
             <li><em>Policy and Society</em></li>
-            <li><em>International Journal of Applied Behavioural Economics</em></li>
+            <li>
+              <em>International Journal of Applied Behavioural Economics</em>
+            </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- ── Public Writing ── -->
     <section class="content-section" id="writing">
       <h2>Public Writing</h2>
-      <p style="font-family:var(--sans);font-size:.9rem;color:var(--muted);">
-        Guest author at the <a href="https://fee.org/people/vijay-victor/" target="_blank" rel="noopener">Foundation for Economic Education</a>
-        and the <a href="https://mises.org/profile/vijay-victor" target="_blank" rel="noopener">Mises Institute</a>.
-        Selected articles: "Greening the MBA, not greenwashing it"; "The rupee is a long way from replacing the dollar";
-        "High bank fixed deposit interest rates may not last for long"; "Inflation: Misled by mismeasurement."
+
+      <p class="section-note">
+        Guest author at the
+        <a href="https://fee.org/people/vijay-victor/">Foundation for Economic Education</a>
+        and the
+        <a href="https://mises.org/profile/vijay-victor">Mises Institute</a>.
       </p>
+
+      <p class="section-note">Selected public writing includes:</p>
+
+      <ul class="plain-list">
+        <li>Greening the MBA, not greenwashing it</li>
+        <li>The rupee is a long way from replacing the dollar</li>
+        <li>High bank fixed deposit interest rates may not last for long</li>
+        <li>Inflation: Misled by mismeasurement</li>
+      </ul>
     </section>
 
-    <!-- ── Contact ── -->
     <section class="content-section" id="contact">
       <h2>Contact</h2>
+
       <div class="contact-grid">
         <div class="contact-row">
           <span class="contact-label">Email</span>
           <a href="mailto:vijay@iitgoa.ac.in">vijay@iitgoa.ac.in</a>
         </div>
+
         <div class="contact-row">
           <span class="contact-label">Office</span>
-          <span>School of Humanities &amp; Social Sciences, IIT Goa, GEC Campus, Farmagudi, Ponda 403401, Goa, India.</span>
-        </div>
-        <div class="contact-row" style="margin-top:.3rem;">
-          <span class="contact-label" style="min-width:70px;"></span>
-          <span style="color:var(--muted);font-size:.88rem;">
-            I welcome enquiries regarding research collaboration, seminar invitations, doctoral supervision,
-            editorial correspondence, and media comments.
+          <span>
+            School of Humanities &amp; Social Sciences,
+            IIT Goa, GEC Campus, Farmagudi,
+            Ponda 403401, Goa, India.
           </span>
         </div>
+      </div>
+
+      <p class="contact-note">
+        I welcome enquiries about research collaboration, seminar
+        invitations, doctoral supervision, editorial correspondence,
+        and media comments.
+      </p>
+
+      <div class="profile-links" aria-label="Additional profiles">
+        <a href="https://orcid.org/0000-0002-0885-5578">ORCID</a>
+        <a href="https://linkedin.com/in/vijay-victor-95059a52">
+          LinkedIn
+        </a>
+        <a href="https://publons.com/researcher/1608242/vijay-victor/">
+          Reviewer profile
+        </a>
       </div>
     </section>
 
@@ -1035,70 +1567,124 @@
 </div>
 
 <footer class="footer">
-  <span>© <span id="yr"></span> Vijay Victor</span>
-  <span>Last updated: June 2026</span>
+  <span>© <span id="yr">2026</span> Vijay Victor</span>
+  <span>
+    Last updated:
+    <time datetime="2026-09-08">September 2026</time>
+  </span>
 </footer>
 
 <script>
-  /* ── Theme toggle ── */
-  const root = document.documentElement;
-  const btn = document.getElementById('themeToggle');
-  const navToggle = document.getElementById('navToggle');
-  const topnav = document.getElementById('topnav');
-  const saved = localStorage.getItem('vv-theme');
-  if (saved) root.setAttribute('data-theme', saved);
+  (() => {
+    const root = document.documentElement;
+    const themeButton = document.getElementById("themeToggle");
+    const menuButton = document.getElementById("navToggle");
+    const nav = document.getElementById("topnav");
+    const header = document.querySelector(".topbar");
+    const mobile = matchMedia("(max-width: 900px)");
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
 
-  btn.addEventListener('click', () => {
-    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    localStorage.setItem('vv-theme', next);
-  });
+    function syncTheme() {
+      const dark = root.dataset.theme === "dark";
 
-  /* ── Mobile navigation ── */
-  navToggle.addEventListener('click', () => {
-    const open = topnav.classList.toggle('open');
-    navToggle.setAttribute('aria-expanded', String(open));
-    navToggle.textContent = open ? 'Close' : 'Menu';
-  });
+      themeButton.textContent = dark ? "Light mode" : "Dark mode";
+      themeButton.setAttribute(
+        "aria-label",
+        dark ? "Switch to light mode" : "Switch to dark mode"
+      );
 
-  topnav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      topnav.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.textContent = 'Menu';
-    });
-  });
-
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && topnav.classList.contains('open')) {
-      topnav.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.textContent = 'Menu';
-      navToggle.focus();
+      themeMeta.content = dark ? "#10100e" : "#1d3461";
     }
-  });
 
-  /* ── Abstract toggle ── */
-  document.querySelectorAll('.abstract-btn').forEach((abstractButton, index) => {
-    const body = abstractButton.closest('.pub').querySelector('.abstract-body');
-    const id = `abstract-${index + 1}`;
-    body.id = id;
-    body.hidden = true;
-    abstractButton.setAttribute('aria-controls', id);
-    abstractButton.setAttribute('aria-expanded', 'false');
-  });
+    themeButton.addEventListener("click", () => {
+      root.dataset.theme =
+        root.dataset.theme === "dark" ? "light" : "dark";
 
-  function toggleAbstract(btn) {
-    const body = btn.closest('.pub').querySelector('.abstract-body');
-    const open = btn.getAttribute('aria-expanded') !== 'true';
-    btn.setAttribute('aria-expanded', String(open));
-    body.hidden = !open;
-    body.classList.toggle('open', open);
-    btn.textContent = (open ? '▾' : '▸') + ' Abstract';
-  }
+      try {
+        localStorage.setItem("vv-theme", root.dataset.theme);
+      } catch (_) {}
 
-  /* ── Footer year ── */
-  document.getElementById('yr').textContent = new Date().getFullYear();
+      syncTheme();
+    });
+
+    syncTheme();
+    themeButton.hidden = false;
+
+    function syncOffset() {
+      root.style.setProperty(
+        "--header-offset",
+        `${header.getBoundingClientRect().height + 20}px`
+      );
+    }
+
+    function setMenu(open) {
+      nav.classList.toggle("open", open);
+      menuButton.setAttribute("aria-expanded", String(open));
+      menuButton.textContent = open ? "Close" : "Menu";
+      syncOffset();
+    }
+
+    menuButton.addEventListener("click", () => {
+      setMenu(!nav.classList.contains("open"));
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        setMenu(false);
+
+        const target = document.getElementById(link.hash.slice(1));
+
+        if (target) {
+          target.setAttribute("tabindex", "-1");
+          target.focus({ preventScroll: true });
+        }
+
+        // Native anchors retain browser history and normal link behaviour.
+      });
+    });
+
+    document.addEventListener("keydown", event => {
+      if (
+        event.key === "Escape" &&
+        nav.classList.contains("open")
+      ) {
+        setMenu(false);
+        menuButton.focus();
+      }
+    });
+
+    header.addEventListener("focusout", event => {
+      if (
+        mobile.matches &&
+        !header.contains(event.relatedTarget)
+      ) {
+        setMenu(false);
+      }
+    });
+
+    mobile.addEventListener("change", () => {
+      const restoreFocus =
+        mobile.matches && nav.contains(document.activeElement);
+
+      setMenu(false);
+
+      if (restoreFocus) {
+        menuButton.focus();
+      }
+    });
+
+    root.classList.add("nav-ready");
+
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(syncOffset).observe(header);
+    }
+
+    window.addEventListener("resize", syncOffset);
+    syncOffset();
+
+    document.getElementById("yr").textContent =
+      new Date().getFullYear();
+  })();
 </script>
 
 </body>
