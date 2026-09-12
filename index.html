@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vijay Victor | Economist | IIT Goa</title>
+<title>Vijay Victor</title>
 <meta name="description" content="Vijay Victor is an economist and Assistant Professor at IIT Goa. Research in behavioural economics, health economics, applied econometrics, and public policy.">
 <meta name="author" content="Vijay Victor">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#1d3461">
 <link rel="canonical" href="https://vjvictor.github.io/">
-<meta property="og:title" content="Vijay Victor | Economist">
+<meta property="og:title" content="Vijay Victor">
 <meta property="og:description" content="Research, publications, teaching, and academic profile of Vijay Victor, IIT Goa.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vjvictor.github.io/">
 <meta property="og:image" content="https://vjvictor.github.io/vijay.png">
 <meta property="og:image:alt" content="Vijay Victor">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Vijay Victor | Economist">
+<meta name="twitter:title" content="Vijay Victor">
 <meta name="twitter:description" content="Research, publications, teaching, and academic profile of Vijay Victor, IIT Goa.">
 <meta name="twitter:image" content="https://vjvictor.github.io/vijay.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -536,14 +536,7 @@
   .contact-grid a {
     overflow-wrap: anywhere;
   }
-
-  .contact-note {
-    margin: 1rem 0 0;
-    font: .9375rem/1.6 var(--sans);
-    color: var(--muted);
-  }
-
-  .footer {
+.footer {
     max-width: 1120px;
     margin: auto;
     padding: 1.25rem 1.5rem 2rem;
@@ -862,7 +855,7 @@
 
     <div class="profile-links" aria-label="Professional links">
       <a href="mailto:vijay@iitgoa.ac.in">Email</a>
-      <a href="CV.pdf">CV (PDF)</a>
+      <a href="CV.pdf.pdf" target="_blank" rel="noopener">CV (PDF)</a>
       <a href="https://scholar.google.com/citations?hl=en&amp;user=eRmy9ssAAAAJ">
         Google Scholar
       </a>
@@ -1364,7 +1357,7 @@
       <h2>Curriculum Vitae</h2>
 
       <p class="section-note">
-        <a href="CV.pdf">Download full CV (PDF)</a>
+        <a href="CV.pdf.pdf" target="_blank" rel="noopener">Download full CV (PDF)</a>
       </p>
 
       <h3 class="subheading">Academic appointments</h3>
@@ -1545,14 +1538,7 @@
           </span>
         </div>
       </div>
-
-      <p class="contact-note">
-        I welcome enquiries about research collaboration, seminar
-        invitations, doctoral supervision, editorial correspondence,
-        and media comments.
-      </p>
-
-      <div class="profile-links" aria-label="Additional profiles">
+<div class="profile-links" aria-label="Additional profiles">
         <a href="https://orcid.org/0000-0002-0885-5578">ORCID</a>
         <a href="https://linkedin.com/in/vijay-victor-95059a52">
           LinkedIn
@@ -1631,15 +1617,6 @@
     nav.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", () => {
         setMenu(false);
-
-        const target = document.getElementById(link.hash.slice(1));
-
-        if (target) {
-          target.setAttribute("tabindex", "-1");
-          target.focus({ preventScroll: true });
-        }
-
-        // Native anchors retain browser history and normal link behaviour.
       });
     });
 
