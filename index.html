@@ -390,6 +390,10 @@
     padding-right: .5rem;
   }
 
+  .article-link:only-child {
+    position: static;
+  }
+
   .paper-summary summary {
     margin-left: 5rem;
     width: fit-content;
@@ -408,19 +412,6 @@
 
   .summary-body p {
     margin: 0;
-  }
-
-  .pub-related {
-    margin: .35rem 0 0;
-    padding-top: .6rem;
-    border-top: 1px dashed var(--rule);
-    font: .9375rem/1.55 var(--sans);
-    color: var(--muted);
-  }
-
-  .pub-related strong,
-  .pub-related em {
-    color: var(--ink);
   }
 
   .book-links {
@@ -490,7 +481,7 @@
     color: var(--muted);
   }
 
-  .cv-row h4 {
+  .cv-row h3 {
     margin: 0 0 .25rem;
     font: 600 1.125rem/1.4 var(--serif);
   }
@@ -758,8 +749,7 @@
     }
 
     h2,
-    h3,
-    h4 {
+    h3 {
       break-after: avoid;
     }
 
@@ -890,9 +880,9 @@
         focus on household financial protection, public-health
         interventions, and consumer behaviour in digital markets.
         I use experimental, quasi-experimental, and survey-based
-        methods. I led a J-PAL South Asia-funded project on disease
-        risk mapping in Kerala and co-led another on maternal
-        nutrition in Karnataka.
+        methods. I have led and co-led two J-PAL South
+        Asia-funded projects on disease risk mapping in Kerala
+        and maternal nutrition in Karnataka.
       </p>
     </div>
 
@@ -900,6 +890,29 @@
       <h2>Selected Publications</h2>
 
       <div class="pub-list">
+
+        <article class="pub">
+          <h3 class="pub-title">
+            Reply to &lsquo;Credible findings, misplaced attribution?
+            Declining out-of-pocket health expenditure in Kerala from
+            2017 to 2020&rsquo;
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Victor, V.</strong>, &amp; Menon, K. V.
+          </p>
+
+          <p class="pub-journal">
+            <em>Social Science &amp; Medicine</em>, 120048 (2026).
+          </p>
+
+          <div class="paper-actions">
+            <a class="article-link"
+               href="https://doi.org/10.1016/j.socscimed.2026.120048">
+              Article<span class="sr-only">: Reply to commentary on Kerala out-of-pocket spending</span>
+            </a>
+          </div>
+        </article>
 
         <article class="pub">
           <h3 class="pub-title">
@@ -929,28 +942,19 @@
 
               <div class="summary-body">
                 <p>
-                  Using a difference-in-differences design on household
-                  panel data from Kerala, Tamil Nadu, and Karnataka
-                  (2017–2020), this paper evaluates whether Kerala's
-                  KASP reform — which integrated chronic-disease medicine
-                  coverage into publicly financed insurance — reduced
-                  out-of-pocket health spending. Net out-of-pocket
-                  spending fell by roughly 32%, concentrated in medicine
-                  expenditure, with larger effects among poorer and
-                  chronically ill households.
+                  This paper uses a difference-in-differences design on
+                  household panel data from Kerala, Tamil Nadu, and
+                  Karnataka (2017–2020) to test whether Kerala's KASP
+                  reform, which added coverage of chronic-disease medicines
+                  to publicly financed insurance, reduced out-of-pocket
+                  health spending. Net out-of-pocket spending fell by about
+                  32%, mostly through lower spending on medicines, with
+                  larger effects among poorer and chronically ill
+                  households.
                 </p>
               </div>
             </details>
           </div>
-
-          <p class="pub-related">
-            Reply to commentary:
-            <strong>Victor, V.</strong>, &amp; Menon, K. V. (2026).
-            Reply to &lsquo;Credible findings, misplaced attribution?
-            Declining out-of-pocket health expenditure in Kerala from
-            2017 to 2020&rsquo;. <em>Social Science &amp; Medicine</em>, 120048.
-            <a href="https://doi.org/10.1016/j.socscimed.2026.120048">Reply<span class="sr-only">: Reply to commentary on Kerala out-of-pocket spending</span></a>
-          </p>
         </article>
 
         <article class="pub">
@@ -980,10 +984,10 @@
 
               <div class="summary-body">
                 <p>
-                  Using nationally representative panel data from India,
-                  this paper examines how spousal bereavement affects
-                  depression, and whether social support networks and
-                  pre-loss circumstances moderate this relationship.
+                  This paper uses nationally representative panel data from
+                  India to study how losing a spouse affects depression, and
+                  whether social support and circumstances before the loss
+                  change that effect.
                 </p>
               </div>
             </details>
@@ -1058,9 +1062,13 @@
 
               <div class="summary-body">
                 <p>
-                  This paper examines the moral frameworks underlying
-                  incentivised fake online reviews and contributes
-                  to behavioural research on dishonesty in digital markets.
+                  In a hypothetical purchase scenario with 411 participants,
+                  the likelihood of leaving a fake review rose with the size
+                  of the cashback offer. Participants who accepted the offer
+                  leaned towards utilitarian and egoist moral frameworks,
+                  while those who declined leaned towards deontology and
+                  virtue theory. Men and younger participants were more
+                  likely to give dishonest ratings.
                 </p>
               </div>
             </details>
@@ -1095,10 +1103,8 @@
 
               <div class="summary-body">
                 <p>
-                  This article provides a bibliometric analysis of
-                  research on nudges and choice architecture in public
-                  policy, mapping major themes, influential contributions,
-                  and emerging directions in the field.
+                  A bibliometric review of published research on nudges and
+                  choice architecture in public policy.
                 </p>
               </div>
             </details>
@@ -1133,9 +1139,13 @@
 
               <div class="summary-body">
                 <p>
-                  This paper studies how message framing influences
-                  COVID-19 vaccine acceptance among millennials
-                  in South India.
+                  A survey of 228 millennials in South India, conducted in
+                  September and October 2021 and analysed with PLS path
+                  modelling and necessary condition analysis. Attitudes
+                  towards vaccination, perceived threat, and indirect social
+                  norms raised vaccination intention under both message
+                  frames, and loss-framed messages led to higher intention
+                  than gain-framed ones.
                 </p>
               </div>
             </details>
@@ -1170,9 +1180,13 @@
 
               <div class="summary-body">
                 <p>
-                  This article examines gym-goers' self-identification
-                  with physically attractive fitness trainers and its
-                  association with intention to exercise.
+                  Drawing on social comparison and social identity theory,
+                  the paper tests whether identification with physically
+                  attractive trainers links appearance and weight-management
+                  motives to gym-goers' intention to exercise. Gym-goers
+                  driven by these motives were more likely to identify with
+                  attractive trainers, and the motives mattered more for
+                  women's exercise intention than for men's.
                 </p>
               </div>
             </details>
@@ -1207,10 +1221,12 @@
 
               <div class="summary-body">
                 <p>
-                  This paper investigates the factors that influence
-                  consumer behaviour and prospective online purchase
-                  decisions when exposed to dynamic pricing, using an
-                  exploratory factor analysis approach.
+                  Based on web-survey responses from 178 online shoppers in
+                  India, an exploratory factor analysis groups 27 items into
+                  seven factors that shape responses to dynamic pricing:
+                  shopping experience, privacy concerns, awareness of
+                  dynamic pricing, buying strategy, fair-price perceptions,
+                  reprisal intentions, and self-protection.
                 </p>
               </div>
             </details>
@@ -1227,7 +1243,7 @@
 
         <div class="wp">
           <span class="wp-status">
-            Completed project — Principal Investigator
+            Principal Investigator (completed)
           </span>
 
           <h3 class="wp-title">
@@ -1242,13 +1258,14 @@
           </p>
 
           <p class="wp-grant">
-            Funding: J-PAL South Asia · ₹16,26,785
+            Funding: J-PAL South Asia · ₹16,26,785 ·
+            <a href="https://www.povertyactionlab.org/initiative-project/mapping-climate-induced-dengue-proliferation-zones-kerala-targeted-health">J-PAL project page<span class="sr-only">: dengue risk mapping in Kerala</span></a>
           </p>
         </div>
 
         <div class="wp">
           <span class="wp-status">
-            Completed project — Co-Principal Investigator
+            Co-Principal Investigator (completed)
           </span>
 
           <h3 class="wp-title">
@@ -1258,18 +1275,19 @@
 
           <p class="wp-desc">
             A randomised evaluation of nudge-based dietary programmes
-            administered at antenatal care clinics. Assessed impacts
-            on meal frequency and dietary diversity among pregnant women.
+            administered at antenatal care clinics. Outcomes were meal
+            frequency and dietary diversity among pregnant women.
           </p>
 
           <p class="wp-grant">
-            Funding: J-PAL South Asia · ₹20,81,162
+            Funding: J-PAL South Asia · ₹20,81,162 ·
+            <a href="https://www.povertyactionlab.org/initiative-project/effectiveness-targeted-interventions-and-antenatal-care-health-outcomes-among">J-PAL project page<span class="sr-only">: maternal nutrition in Karnataka</span></a>
           </p>
         </div>
 
         <div class="wp">
           <span class="wp-status">
-            Funded project — Principal Investigator
+            Principal Investigator
           </span>
 
           <h3 class="wp-title">
@@ -1278,10 +1296,9 @@
           </h3>
 
           <p class="wp-desc">
-            Examines how real-time traffic information displayed on
-            food delivery platforms shapes consumer wait-time expectations
-            and order decisions, using a behavioural nudges and
-            consumer decision-making framework.
+            Examines how real-time traffic information shown on food
+            delivery apps affects customers' expected waiting times and
+            their ordering decisions.
           </p>
 
           <p class="wp-grant">
@@ -1289,6 +1306,31 @@
           </p>
         </div>
 
+      </div>
+    </section>
+
+    <section class="content-section" id="fellowships">
+      <h2>Fellowships</h2>
+
+      <div class="cv-list">
+        <div class="cv-row">
+          <div class="cv-date">2026</div>
+          <div>
+            <h3>PAIE Scholar, Project AI Evidence</h3>
+            <p>
+              Abdul Latif Jameel Poverty Action Lab (J-PAL),
+              Massachusetts Institute of Technology.
+            </p>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="cv-date">2021, 2023</div>
+          <div>
+            <h3>Indian Scholars Program</h3>
+            <p>J-PAL South Asia.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1390,7 +1432,7 @@
         <div class="cv-row">
           <div class="cv-date">Jun 2026 – present</div>
           <div>
-            <h4>Assistant Professor</h4>
+            <h3>Assistant Professor</h3>
             <p>
               School of Humanities and Social Sciences,
               Indian Institute of Technology Goa, India.
@@ -1401,7 +1443,7 @@
         <div class="cv-row">
           <div class="cv-date">Feb 2024 – Jun 2026</div>
           <div>
-            <h4>Assistant Professor</h4>
+            <h3>Assistant Professor</h3>
             <p>
               Department of Humanities and Social Sciences,
               Indian Institute of Technology Roorkee, India.
@@ -1412,7 +1454,7 @@
         <div class="cv-row">
           <div class="cv-date">Jul 2022 – Jan 2024</div>
           <div>
-            <h4>Assistant Professor &amp; Area Co-Chair</h4>
+            <h3>Assistant Professor &amp; Area Co-Chair</h3>
             <p>
               Accounting, Economics and Finance Area,
               TA Pai Management Institute,
@@ -1424,7 +1466,7 @@
         <div class="cv-row">
           <div class="cv-date">Jul 2020 – Jun 2022</div>
           <div>
-            <h4>Assistant Professor</h4>
+            <h3>Assistant Professor</h3>
             <p>
               Department of Economics,
               CHRIST University, Bangalore, India.
@@ -1439,7 +1481,7 @@
         <div class="cv-row">
           <div class="cv-date">Aug 2021 – present</div>
           <div>
-            <h4>Visiting Researcher</h4>
+            <h3>Visiting Researcher</h3>
             <p>
               College of Business and Economics,
               University of Johannesburg, South Africa.
@@ -1452,20 +1494,9 @@
 
       <div class="cv-list">
         <div class="cv-row">
-          <div class="cv-date">2026</div>
-          <div>
-            <h4>PAIE Scholar, Project AI Evidence</h4>
-            <p>
-              Abdul Latif Jameel Poverty Action Lab (J-PAL),
-              Massachusetts Institute of Technology.
-            </p>
-          </div>
-        </div>
-
-        <div class="cv-row">
           <div class="cv-date">2017 – 2020</div>
           <div>
-            <h4>PhD in Economics — <em>Summa Cum Laude</em></h4>
+            <h3>PhD in Economics, <em>summa cum laude</em></h3>
             <p>
               Doctoral School of Economic and Regional Sciences,
               Szent István University
@@ -1477,7 +1508,7 @@
         <div class="cv-row">
           <div class="cv-date">2017</div>
           <div>
-            <h4>Stipendium Hungaricum Fully Funded PhD Fellowship</h4>
+            <h3>Stipendium Hungaricum Fully Funded PhD Fellowship</h3>
             <p>Hungarian Government, Budapest, Hungary.</p>
           </div>
         </div>
@@ -1485,7 +1516,7 @@
         <div class="cv-row">
           <div class="cv-date">2016</div>
           <div>
-            <h4>Second Rank, M.A. Economics</h4>
+            <h3>Second Rank, M.A. Economics</h3>
             <p>University of Kerala.</p>
           </div>
         </div>
@@ -1493,7 +1524,7 @@
         <div class="cv-row">
           <div class="cv-date">2014</div>
           <div>
-            <h4>Erasmus Mundus India to Europe Fellowship</h4>
+            <h3>Erasmus Mundus India to Europe Fellowship</h3>
             <p>
               European Commission · University of Warsaw,
               Warsaw, Poland.
@@ -1545,13 +1576,13 @@
         <a href="https://mises.org/profile/vijay-victor">Mises Institute</a>.
       </p>
 
-      <p class="section-note">Selected public writing includes:</p>
+      <p class="section-note">Selected articles:</p>
 
       <ul class="plain-list">
-        <li>Greening the MBA, not greenwashing it</li>
-        <li>The rupee is a long way from replacing the dollar</li>
-        <li>High bank fixed deposit interest rates may not last for long</li>
-        <li>Inflation: Misled by mismeasurement</li>
+        <li>Greening the MBA, not greenwashing it. <em>Hindu BusinessLine</em>, May 2023.</li>
+        <li>The rupee is a long way from replacing the dollar. <em>Deccan Herald</em>, May 2023.</li>
+        <li>High bank fixed deposit interest rates may not last for long. <em>Mint</em>, June 2023.</li>
+        <li>Inflation: Misled by mismeasurement. <em>Deccan Herald</em>, December 2022.</li>
       </ul>
     </section>
 
